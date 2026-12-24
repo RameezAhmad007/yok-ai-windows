@@ -56,6 +56,8 @@ New to Yok-AI? Set it up first with the [Setup Guide](SETUP-GUIDE.md), then come
 
 ### The buttons at the top of the window
 
+<img src="screenshots/main-window.png" width="380" alt="The Yok-AI main window" />
+
 In the title bar:
 
 | Button | What it does | Section |
@@ -321,6 +323,8 @@ Open Settings (the gear at the top, or the AI name at the bottom right), pick a 
 
 ## 13. Chat with formatted answers
 
+<img src="screenshots/chat.png" width="380" alt="A sales question and a formatted answer in the chat" />
+
 **Why it was needed**
 During a call you need answers you can read at a glance, not walls of text.
 
@@ -333,6 +337,8 @@ During a call you need answers you can read at a glance, not walls of text.
 Type in the message box at the bottom and press **Enter** (or click ➤). **Ctrl+Enter** adds a new line.
 
 ## 14. Screenshot questions (Ctrl+Alt+C)
+
+<img src="screenshots/screenshot-question.png" width="380" alt="An answer about a screenshot of a proposal" />
 
 **Why it was needed**
 Often the question is *on your screen*: a slide, a code snippet, an error, a form. Retyping it is slow.
@@ -395,6 +401,8 @@ Click **Memory** at the top to switch. Hover over it to see whether it's on or o
 
 ## 18. Live transcription
 
+<img src="screenshots/transcription.png" width="380" alt="Live transcript of a client call" />
+
 **Why it was needed**
 In a fast meeting it's easy to miss what someone said, and impossible to take notes while talking. A written transcript lets you look back, and lets the AI help with what's being said.
 
@@ -421,6 +429,8 @@ In a fast meeting it's easy to miss what someone said, and impossible to take no
 It hears what comes out of your speakers or headphones, that is, the *other* people. Get consent where the law requires it before you transcribe a call.
 
 ## 19. AI notes
+
+<img src="screenshots/insights.png" width="380" alt="AI notes with action items and questions to ask the client" />
 
 **Why it was needed**
 Reading a full transcript during a call is too slow. You need the important parts pulled out for you.
@@ -482,6 +492,8 @@ Click **Transcript** at the top. It's purple while the block is shown, grey whil
 
 ## 24. Default prompts
 
+<img src="screenshots/context.png" width="380" alt="The Prompts panel filled in for a sales call" />
+
 **Why it was needed**
 The same question needs different answers in different meetings. "What should I say?" means something else in a first sales call than in a project update with a long-time client. Without context the AI has to guess.
 
@@ -512,6 +524,8 @@ Example: *"I run a web design agency and this is a discovery call with a new cli
 # Part E: Settings and privacy
 
 ## 25. Settings screen
+
+<img src="screenshots/settings.png" width="380" alt="The Settings screen" />
 
 **Why it was needed**
 Everyone uses a different AI and has different keys, so Yok-AI needs one place to set them up.

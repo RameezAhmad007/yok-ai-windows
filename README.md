@@ -23,11 +23,12 @@ If Windows shows "Windows protected your PC", click **More info** → **Run anyw
 
 </div>
 
-> **About the screenshots:** Yok-AI hides its own window from screen capture, so a normal screenshot or recording shows only what is behind it. The pictures below were taken with the app started as `YokAI.exe --screenshot-mode`, which turns the hiding off for that run only.
+> **About the screenshots:** Yok-AI hides its own window from screen capture, so a normal screenshot or recording shows only what is behind it. The pictures below were taken with the app started as `YokAI.exe --screenshot-mode`, which turns the hiding off for that run only. That is why the badge says **Visible**; in normal use it is a green **Hidden**. The client and proposal in them are made up.
 
 <p align="center">
-  <img src="docs/screenshots/insights.png" width="49%" alt="AI notes on a live meeting transcript" />
-  <img src="docs/screenshots/chat.png" width="49%" alt="Chatting with the assistant" />
+  <img src="docs/screenshots/insights.png" width="32%" alt="Live transcript of a client call with AI notes and questions to ask" />
+  <img src="docs/screenshots/chat.png" width="32%" alt="Asking what to say when a client finds the quote too high" />
+  <img src="docs/screenshots/screenshot-question.png" width="32%" alt="Asking which package fits a client from a screenshot of a proposal" />
 </p>
 
 ## Contents
